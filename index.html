@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech | Dashboard Operacional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <div class="flex h-screen">
+        <aside class="w-64 bg-green-900 text-white hidden md:flex flex-col">
+            <div class="p-6 text-2xl font-bold border-b border-green-800">
+                <i class="fas fa-leaf mr-2 text-green-400"></i>AgroTech
+            </div>
+            <nav class="flex-1 p-4 space-y-2">
+                <a href="#" class="block py-2.5 px-4 rounded bg-green-700">Dashboard</a>
+                <a href="#" class="block py-2.5 px-4 rounded hover:bg-green-800 transition">Safras</a>
+                <a href="#" class="block py-2.5 px-4 rounded hover:bg-green-800 transition">Vendas</a>
+                <a href="#" class="block py-2.5 px-4 rounded hover:bg-green-800 transition">Logística</a>
+                <a href="#" class="block py-2.5 px-4 rounded hover:bg-green-800 transition">Relatórios</a>
+            </nav>
+            <div class="p-4 border-t border-green-800 text-sm text-green-300">
+                Status do Sistema: <span class="text-green-400">Online</span>
+            </div>
+        </aside>
+
+        <main class="flex-1 overflow-y-auto">
+            <header class="bg-white shadow-sm p-4 flex justify-between items-center">
+                <h2 class="text-xl font-semibold text-gray-800">Painel de Indicadores 2026</h2>
+                <div class="flex items-center space-x-4">
+                    <div class="text-right">
+                        <p class="text-xs text-gray-500 uppercase font-bold">Câmbio Atual</p>
+                        <p class="text-sm font-bold text-blue-600">USD $1,00 = R$ 5,12 <i class="fas fa-caret-up"></i></p>
+                    </div>
+                    <img src="https://ui-avatars.com/api/?name=Admin+Agro&background=059669&color=fff" class="w-10 h-10 rounded-full border">
+                </div>
+            </header>
+
+            <div class="p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-green-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">Faturamento Total</p>
+                            <h3 class="text-2xl font-bold text-gray-800">R$ 4.2M</h3>
+                        </div>
+                        <i class="fas fa-chart-line text-green-500 text-2xl"></i>
+                    </div>
+                    <p class="text-xs text-green-600 mt-4 font-semibold">+12% em relação ao mês anterior</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-yellow-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">Produção Soja (Ton)</p>
+                            <h3 class="text-2xl font-bold text-gray-800">12.500</h3>
+                        </div>
+                        <i class="fas fa-seedling text-yellow-600 text-2xl"></i>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 mt-4">
+                        <div class="bg-yellow-500 h-1.5 rounded-full" style="width: 85%"></div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">85% da meta atingida</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-orange-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">Produção Milho (Ton)</p>
+                            <h3 class="text-2xl font-bold text-gray-800">8.920</h3>
+                        </div>
+                        <i class="fas fa-wheat-awn text-orange-500 text-2xl"></i>
+                    </div>
+                    <div class="w-full bg-gray-200 rounded-full h-1.5 mt-4">
+                        <div class="bg-orange-500 h-1.5 rounded-full" style="width: 62%"></div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">62% da meta atingida</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">Meta Geral (2026)</p>
+                            <h3 class="text-2xl font-bold text-gray-800">74%</h3>
+                        </div>
+                        <i class="fas fa-bullseye text-blue-500 text-2xl"></i>
+                    </div>
+                    <p class="text-xs text-blue-600 mt-4 font-semibold">Previsão de conclusão: Outubro</p>
+                </div>
+            </div>
+
+            <div class="p-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="lg:col-span-2 bg-white rounded-xl shadow-sm overflow-hidden">
+                    <div class="p-4 border-b flex justify-between items-center">
+                        <h4 class="font-bold text-gray-700">Cotação de Commodities (Bolsa)</h4>
+                        <span class="text-xs text-gray-400 font-normal">Atualizado há 5 min</span>
+                    </div>
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50 text-gray-500 text-xs uppercase">
+                            <tr>
+                                <th class="p-4">Produto</th>
+                                <th class="p-4">Preço (Saca)</th>
+                                <th class="p-4">Variação</th>
+                                <th class="p-4">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm text-gray-600">
+                            <tr class="border-b hover:bg-gray-50 transition">
+                                <td class="p-4 font-medium">Soja (Paranaguá)</td>
+                                <td class="p-4">R$ 138,50</td>
+                                <td class="p-4 text-green-600">+0.45%</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold">ALTA</span></td>
+                            </tr>
+                            <tr class="border-b hover:bg-gray-50 transition">
+                                <td class="p-4 font-medium">Milho (B3)</td>
+                                <td class="p-4">R$ 62,10</td>
+                                <td class="p-4 text-red-600">-1.20%</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-red-100 text-red-700 rounded-full text-xs font-bold">BAIXA</span></td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="p-4 font-medium">Trigo</td>
+                                <td class="p-4">R$ 1.250,00</td>
+                                <td class="p-4 text-gray-600">0.00%</td>
+                                <td class="p-4"><span class="px-2 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-bold">ESTÁVEL</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm p-4">
+                    <h4 class="font-bold text-gray-700 mb-4 border-b pb-2">Alertas de Campo</h4>
+                    <div class="space-y-4">
+                        <div class="flex gap-3 items-start border-b pb-3">
+                            <div class="bg-blue-100 text-blue-600 p-2 rounded">
+                                <i class="fas fa-cloud-rain"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Previsão de Chuva Forte</p>
+                                <p class="text-xs text-gray-500">Setor Norte - Início em 2h</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start border-b pb-3">
+                            <div class="bg-red-100 text-red-600 p-2 rounded">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Alerta de Pragas</p>
+                                <p class="text-xs text-gray-500">Talhão 04 - Monitoramento necessário</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 items-start">
+                            <div class="bg-green-100 text-green-600 p-2 rounded">
+                                <i class="fas fa-truck-moving"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold">Carga Despachada</p>
+                                <p class="text-xs text-gray-500">200 Ton de Soja em trânsito para Porto</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
